@@ -7,4 +7,5 @@ Landingpage mit Online-Rechner. Reines HTML ohne Build, Texte auf Deutsch, Anred
 - Den Namen „Laufband Schritte“, den Aufbau der übergebenen Daten und den Speicherschlüssel `lb` nicht ändern, sonst laufen eingerichtete Kurzbefehle und gespeicherte Eingaben ins Leere.
 - Nichts von anderen Servern laden, die Schriften liegen in `fonts/`. Kommt etwas dazu (zum Beispiel Reichweitenmessung), erst `datenschutz.html` anpassen.
 - Die Seite sagt, dass die App im Test und nicht im App Store ist. Erst ändern, wenn das nicht mehr stimmt. Keine erfundenen Bewertungen oder Nutzerzahlen.
-- Das Repository ist öffentlich: keine persönlichen Daten hinein, außer den Pflichtangaben in `impressum.html` und `datenschutz.html`. Ändern sie sich, beide Seiten anpassen.
+- `hilfe.html` ist die Hilfe- und Support-Seite der App, die App verlinkt sie. Ändert sich etwas an Laufband, Health oder Watch, dort mit anpassen. Kontakt für App und Hilfe ist info@christopher-zotter.com (Wunsch von Christopher).
+- Das Repository ist öffentlich: keine persönlichen Daten hinein, außer den Pflichtangaben in `impressum.html` und `datenschutz.html` und der Kontaktadresse in `hilfe.html`. Ändern sie sich, alle Seiten anpassen.
