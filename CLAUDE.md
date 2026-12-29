@@ -1,0 +1,10 @@
+# PadBuddy Homepage
+
+Landingpage mit Online-Rechner. Reines HTML ohne Build, Texte auf Deutsch, Anrede „Du“. Design wie die App (Repo `padbuddy-ios`): Schwarz, Weiß, Akzent `#d2ff3c`, Rot `#ff6961` nur fürs Anhalten.
+
+- Änderungen gehen direkt nach `main`, Vercel veröffentlicht jeden Push.
+- Die Formel im Rechner gleicht `Shared/WalkMath.swift` in `padbuddy-ios`. Änderungen an beiden Stellen gleich halten.
+- Den Namen „Laufband Schritte“, den Aufbau der übergebenen Daten und den Speicherschlüssel `lb` nicht ändern, sonst laufen eingerichtete Kurzbefehle und gespeicherte Eingaben ins Leere.
+- Nichts von anderen Servern laden, die Schriften liegen in `fonts/`. Kommt etwas dazu (zum Beispiel Reichweitenmessung), erst `datenschutz.html` anpassen.
+- Die Seite sagt, dass die App im Test und nicht im App Store ist. Erst ändern, wenn das nicht mehr stimmt. Keine erfundenen Bewertungen oder Nutzerzahlen.
+- Das Repository ist öffentlich: keine persönlichen Daten hinein.
